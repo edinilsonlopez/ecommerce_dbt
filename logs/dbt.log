@@ -1,0 +1,96 @@
+[0m22:44:35.650003 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a8804634c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a88047db710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a88035b9eb0>]}
+
+
+============================== 22:44:35.656531 | 1cc0859a-fd33-47ba-8b36-edbde25934c3 ==============================
+[0m22:44:35.656531 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:44:35.657699 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'log_path': 'logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'warn_error': 'None', 'static_parser': 'True', 'no_print': 'None', 'invocation_command': 'dbt init', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'target_path': 'None', 'partial_parse': 'True', 'log_cache_events': 'False', 'empty': 'None', 'fail_fast': 'False', 'introspect': 'True', 'quiet': 'False', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'log_format': 'default', 'profiles_dir': '/home/edi/.dbt', 'version_check': 'True'}
+[0m22:44:42.712408 [debug] [MainThread]: Starter project path: /home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m22:44:42.747649 [info ] [MainThread]: 
+Your new dbt project "ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:44:42.753135 [info ] [MainThread]: Setting up your profile.
+[0m22:47:37.994507 [error] [MainThread]: Encountered an error:
+
+[0m22:47:38.012297 [error] [MainThread]: Traceback (most recent call last):
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/cli/main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/task/init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/task/init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/task/init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/task/init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/task/init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/click/termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/click/termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m22:47:38.033148 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 182.51942, "process_in_blocks": "24", "process_kernel_time": 0.341934, "process_mem_max_rss": "106688", "process_out_blocks": "72", "process_user_time": 3.856982}
+[0m22:47:38.037781 [debug] [MainThread]: Command `dbt init` failed at 22:47:38.036983 after 182.53 seconds
+[0m22:47:38.041269 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a88035b9eb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a880291f8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a88027bb740>]}
+[0m22:47:38.045750 [debug] [MainThread]: Flushing usage events
+[0m22:47:42.133174 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:47:55.115605 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b29b24920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b2926a4b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b2963d3a0>]}
+
+
+============================== 22:47:55.120994 | f1813bdb-976a-4f61-b0cb-1e99750157d5 ==============================
+[0m22:47:55.120994 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:47:55.122090 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs', 'static_parser': 'True', 'use_colors': 'True', 'printer_width': '80', 'introspect': 'True', 'profiles_dir': '/home/edi/.dbt', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'version_check': 'True', 'invocation_command': 'dbt init', 'no_print': 'None', 'write_json': 'True', 'warn_error': 'None', 'empty': 'None', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'log_format': 'default', 'debug': 'False'}
+[0m22:48:07.776621 [info ] [MainThread]: A project called ecommerce already exists here.
+[0m22:48:07.784471 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 12.775097, "process_in_blocks": "6120", "process_kernel_time": 0.298129, "process_mem_max_rss": "103344", "process_out_blocks": "0", "process_user_time": 2.986025}
+[0m22:48:07.788744 [debug] [MainThread]: Command `dbt init` succeeded at 22:48:07.787751 after 12.78 seconds
+[0m22:48:07.793315 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b2b86ca10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b28a97740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a0b2a4391c0>]}
+[0m22:48:07.798371 [debug] [MainThread]: Flushing usage events
+[0m22:48:09.078481 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:48:46.231370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cccd0d1ccb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cccd01ba840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7cccd198cdd0>]}
+
+
+============================== 22:48:46.236791 | 2a23dc9a-5386-4865-ad57-17cc9a607fb4 ==============================
+[0m22:48:46.236791 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:48:46.237967 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'no_print': 'None', 'fail_fast': 'False', 'log_path': 'logs', 'profiles_dir': '/home/edi/.dbt', 'invocation_command': 'dbt init', 'log_format': 'default', 'log_cache_events': 'False', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'empty': 'None', 'version_check': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'use_colors': 'True', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'target_path': 'None'}
+[0m22:48:53.425000 [debug] [MainThread]: Starter project path: /home/edi/estudo/JD/ecommerce/venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m22:48:53.454500 [info ] [MainThread]: 
+Your new dbt project "ecommerce" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:48:53.458982 [info ] [MainThread]: Setting up your profile.
